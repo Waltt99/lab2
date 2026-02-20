@@ -1,4 +1,4 @@
-// 1️⃣ getElementById - cambiar texto del título
+//  getElementById - cambiar texto del título
 function saludar() {
   const nombre = document.getElementById("entrada").value;
   const titulo = document.getElementById("titulo");
@@ -12,7 +12,7 @@ function saludar() {
   }, 1000);
 }
 
-// 2️⃣ getElementsByClassName - cambiar color de todos los párrafos
+// getElementsByClassName - cambiar color de todos los párrafos
 const botonColor = document.getElementById("botonColor");
 botonColor.addEventListener("click", () => {
   const textos = document.getElementsByClassName("texto");
@@ -22,20 +22,20 @@ botonColor.addEventListener("click", () => {
   }
 });
 
-// 3️⃣ querySelector - manipular un solo elemento (imagen)
+// querySelector - manipular un solo elemento (imagen)
 const imagen = document.querySelector("#imagen");
 imagen.addEventListener("click", () => {
   imagen.style.transform = imagen.style.transform ? "" : "rotate(10deg) scale(1.1)";
 });
 
-// 4️⃣ querySelectorAll - cambiar estilo a varios elementos
+// querySelectorAll - cambiar estilo a varios elementos
 const todosBotones = document.querySelectorAll("button");
 todosBotones.forEach(boton => {
   boton.addEventListener("mouseover", () => boton.style.background = "#9333ea");
   boton.addEventListener("mouseout", () => boton.style.background = "#6a0dad");
 });
 
-// 5️⃣ getElementsByTagName - ocultar o mostrar imagen
+// getElementsByTagName - ocultar o mostrar imagen
 const botonOcultar = document.getElementById("botonOcultar");
 botonOcultar.addEventListener("click", () => {
   const imgs = document.getElementsByTagName("img");
